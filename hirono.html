@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SMH.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 18px;
+      line-height: 1.7;
+      color: #333;
+      background-color: #f8f8f8;
+    }
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      margin: 0 0 15px 0;
+    }
+    h1 {
+      font-size: 48px;
+      font-weight: 700;
+      color: #222;
+    }
+    h2 {
+      font-size: 26px;
+      font-weight: 400;
+      color: #555;
+    }
+    h3 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #ff3b3b;
+    }
+    p {
+      font-size: 18px;
+      margin-bottom: 20px;
+      color: #444;
+    }
+    .banner img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #fff;
+      padding: 15px 30px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .logo {
+      height: 60px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-links li a {
+      text-decoration: none;
+      color: #222;
+      font-weight: 700;
+      padding: 10px 15px;
+      transition: all 0.3s;
+    }
+    .nav-links li a:hover {
+      background-color: #ff3b3b;
+      color: #fff;
+      border-radius: 5px;
+    }
+    @media (max-width: 900px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+      .nav-links {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+    .magazine-section {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .magazine-image img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .magazine-content h1 {
+      font-size: 40px;
+      margin-bottom: 15px;
+      color: #222;
+    }
+
+    .magazine-content h2 {
+      font-size: 22px;
+      font-weight: 400;
+      color: #777;
+      margin-bottom: 25px;
+    }
+
+    .magazine-content p {
+      font-size: 18px;
+      color: #444;
+      margin-bottom: 18px;
+      text-align: justify;
+    }
+
+    @media (max-width: 900px) {
+      .magazine-section {
+        grid-template-columns: 1fr;
+      }
+    }
+
+
+    .blindbox-section {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+    .blindbox-section h1 {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      margin-bottom: 40px;
+      color: #222;
+    }
+    .blindbox-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+    }
+    .blindbox-item {
+      text-align: center;
+    }
+    .blindbox-item img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .blindbox-item img:hover {
+      transform: scale(1.05);
+    }
+    .blindbox-item p {
+      margin-top: 10px;
+      font-weight: 600;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="banner">
+    <img src="header.png" alt="Banner">
+  </div>
+
+  <nav>
+    <img src="smhlogo.png" alt="Logo" class="logo">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skullpanda.html">Skullpanda</a></li>
+      <li><a href="hirono.html">Hirono</a></li>
+      <li><a href="molly.html">Molly</a></li>
+    </ul>
+  </nav>
+
+  <section class="magazine-section">
+    <div class="magazine-image">
+      <img src="loghiro.jpg" alt="Hirono">
+    </div>
+    <div class="magazine-content">
+      <h1>Hirono</h1>
+      <p>
+        Hirono isn’t just a figure; it’s an artistic statement that blends
+        curiosity, nostalgia, and a hint of melancholy. Known for its distinctive design and deeply
+        expressive features, Hirono stands out in the world of collectible art.
+      </p>
+      <p>
+        Each piece tells a story — a quiet moment frozen in time, leaving
+        collectors wondering about the emotions and adventures hidden behind those glassy eyes.
+        Whether it's joy, sadness, or mystery, Hirono captures it in a way that feels deeply personal.
+      </p>
+      <p>
+        From limited-edition releases to collaborations with other artists, Hirono continues to evolve,
+        bringing a modern twist to traditional collectible art. It’s more than a toy — it’s a glimpse into
+        a whole new world of imagination and storytelling.
+      </p>
+    </div>
+  </section>
+
+  <section class="magazine-section" style="grid-template-columns: 1fr 1fr;">
+    <div class="magazine-content">
+      <h1>Meet Lang: The Visionary Behind Hirono</h1>
+      <h2>The artist who brought Hirono to life</h2>
+      <p>
+        Behind the magic of Hirono is Lang, a talented creator whose vision and creativity have shaped the character's identity. Lang's passion for storytelling and design led to the birth of Hirono, a figure that blends both nostalgia and contemporary art.
+      </p>
+      <p>
+        Inspired by childhood memories and the complexities of human emotion, Lang uses each design to communicate feelings that words often cannot express. Through Hirono, Lang invites collectors into a deeply personal world of wonder and reflection.
+      </p>
+      <p>
+        With each new release, Lang pushes the boundaries of collectible art, proving that these figures are more than just toys — they are pieces of modern culture and heartfelt storytelling.
+      </p>
+    </div>
+    <div class="magazine-image">
+      <img src="lang.png" alt="Lang">
+    </div>
+  </section>
+
+
+  <section class="blindbox-section">
+    <h1>My Favorite Hirono Series</h1>
+    <div class="blindbox-grid">
+      <div class="blindbox-item">
+        <img src="box1.png" alt="Hirono Box 1">
+        <p>The Other One</p>
+      </div>
+      <div class="blindbox-item">
+        <img src="box2.png" alt="Hirono Box 2">
+        <p>Reshape</p>
+      </div>
+      <div class="blindbox-item">
+        <img src="box3.png" alt="Hirono Box 3">
+        <p>Clot</p>
+      </div>
+      <div class="blindbox-item">
+        <img src="box4.png" alt="Hirono Box 4">
+        <p>Echo</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
